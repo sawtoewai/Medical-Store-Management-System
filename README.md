@@ -6,6 +6,9 @@
 
 # Home
 
+# admin
+# superuser
+
 https://github.com/user-attachments/assets/fe7db761-0647-4c1d-ae40-b8a128fe859c
 
 # Company
